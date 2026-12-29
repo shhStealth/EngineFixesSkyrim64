@@ -1,0 +1,17 @@
+name: Fork test build
+
+on:
+  push:
+    branches:
+      - 'test/skin-tint-build'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    uses: ./.github/workflows/build-reusable.yml
+    permissions:
+      contents: read
+    with:
+      upload-artifact: true

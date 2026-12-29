@@ -30,7 +30,7 @@ jobs:
     # preset's generator/toolset and the toolset CommonLibVR's prebuilt release
     # bundles are built with.
     runs-on: windows-2025
-    if: github.repository_owner == 'alandtse'
+    if: github.repository_owner == 'shhStealth'
     timeout-minutes: 60
     permissions:
       contents: read
